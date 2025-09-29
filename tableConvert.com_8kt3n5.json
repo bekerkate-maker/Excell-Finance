@@ -1,0 +1,98 @@
+[
+  {
+    "General Info": "",
+    "": ""
+  },
+  {
+    "General Info": "Class number",
+    "": ""
+  },
+  {
+    "General Info": "Student Name",
+    "": ""
+  },
+  {
+    "General Info": "Student Number",
+    "": ""
+  },
+  {
+    "General Info": "Assigned company",
+    "": ""
+  },
+  {
+    "General Info": "Destination country assignment",
+    "": ""
+  },
+  {
+    "General Info": "",
+    "": ""
+  },
+  {
+    "General Info": "",
+    "": ""
+  },
+  {
+    "General Info": "",
+    "": ""
+  },
+  {
+    "General Info": "",
+    "": ""
+  },
+  {
+    "General Info": "",
+    "": ""
+  },
+  {
+    "General Info": "Short explanation per sheet",
+    "": ""
+  },
+  {
+    "General Info": "",
+    "": ""
+  },
+  {
+    "General Info": "Accounts",
+    "": "Income Statement"
+  },
+  {
+    "General Info": "This overview show the accounts that you can use for the income statement as well as for the balance Sheet. Don't use self made-up accounts. Make sure that your Income Statement as well as your Balance Sheet has a profesional look. Amounts in euro's (no decimals) and using the proper terms for totals and subtotals. The (sub-)totals that you have to show within the Income statement are Trade Margin, Gross Profit, Operating Expenses, Operating Profit, Profit Before tax and Net Profit. The (sub-)totals that you need to show within the Balance sheet are Total Fixed assets, Total Current Assets, Total Equity, Total Current Liabilities, and the Balance Sheet totals.",
+    "": "The whole Income Statement needs to be buildusing formula's, retrieving the amounts calculated in the other Sheets. Similar to the cash budget sheet."
+  },
+  {
+    "General Info": "",
+    "": ""
+  },
+  {
+    "General Info": "Sales Forecast and Budget",
+    "": "Balance Sheet"
+  },
+  {
+    "General Info": "Only the yellow cells need to be entered manually. All other cells need to be filled using formula's. This sheet is the basis for your budgeted revenue as well as for your expected cash inflow.",
+    "": "You have to enter cell C42 manually. Based on the description given. All other cells need to be calculated by using formula's, retrieving amounts calculated in the other sheets. Make sure the that the accounting equatin is a fact! Check also if you meet the banking requirements per the end of each quarter. If not, you need to adjust your policies (sales, procurement, dividends etc.) "
+  },
+  {
+    "General Info": "",
+    "": ""
+  },
+  {
+    "General Info": "Sales & Operations Planning",
+    "": "Cash Flow Statement"
+  },
+  {
+    "General Info": "Also in this sheet the yellow cells need to be entered manually. All other cells need to be filed using formula's. It is important that you make the purchase planning calculating the maximum capacity of a container. Also taking into account taht you want to have a certain level of safety stock per the end of every month. This sheet is an important basis for the COCP sheet.",
+    "": "All cells need to be calculated by using formula's, retrieving amounts calculated in the other sheets. Make sure the check shows a 'zero' per every quarterly balance sheet."
+  },
+  {
+    "General Info": "",
+    "": ""
+  },
+  {
+    "General Info": "Cost of Goods Purchased",
+    "": "Bank Loan & Overdraft"
+  },
+  {
+    "General Info": "Also in this sheet the yellow celss need to be entered manually. All other cells need to be filed using formula's. This sheet is the basis for calculating the cost prices per product as well as the related logistics costs per product. It also calculates the monhly inventory values (also needed for the balance Sheet). The monthly inventory levels are the basis for calculating the monthly storage costs. Also logistics cash-out flows are calculated in this sheet.",
+    "": "Yellow cells has to be entered manually, based on the description given. All other cells must be filled by using formula's. The content of this sheet is used by Cash Budget, Income Statement (Interest amounts), Balance Sheet. Amounts filled in at this sheet will be used at Cash Budget. Check Cash Budget that you do not have a cash shortage per the end of a month!!"
+  }
+]
